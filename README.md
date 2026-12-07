@@ -41,4 +41,4 @@ A Python scientific-computing project featuring Monte Carlo π estimation and Ru
 
 ## Current Focus
 
-Continuing to develop my practical knowledge of DevOps and cloud engineering through hands-on projects
+Continuing to develop my practical knowledge of DevOps and widening its scope through Observability and Security.
