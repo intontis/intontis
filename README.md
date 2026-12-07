@@ -33,7 +33,7 @@ I'm a physicist expanding my expertise into **DevOps, Cloud Engineering and Auto
 
 An interactive Flask and PostgreSQL application deployed to Azure Kubernetes Service (AKS). Implemented an Azure Pipelines CI/CD workflow with automated testing, container publishing to Azure Container Registry (ACR), GitHub-based GitOps updates and Argo CD deployments.
 
-### [Monte Carlo Simulations](https://github.com/intontis/monte_carlo_simulations)
+### [Monte Carlo Simulations](https://github.com/intontis/Monte_Carlo_Simulations)
 
 A Python scientific-computing project featuring Monte Carlo π estimation and Rutherford particle-scattering simulations. Implemented reusable modules, automated testing with pytest, Ruff code-quality checks and an 80% coverage gate. Added GitHub Actions CI, container publishing to GHCR and Kubernetes Job deployments on OpenShift.
 
